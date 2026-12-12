@@ -1,0 +1,67 @@
+{
+  "card": {
+    "shot": 1,
+    "version": 1,
+    "script": "镜头中有一名女孩坐在车内后座。",
+    "direction": "核对人物与座位；无法判断前后排时说明不确定。",
+    "seconds": 1.5,
+    "note": "依据文件名拟写的测试镜头单，并非原始脚本",
+    "project": "summary-check-6ce8862571a0"
+  },
+  "video": "video.mp4",
+  "review": {
+    "verdict": "截取使用",
+    "scores": {
+      "脚本符合度": 40,
+      "画面与动作": 16,
+      "剪辑可用性": 9
+    },
+    "comment": "女孩在车内的人物与场景基本符合脚本，但近景较难完全确认前后排，且后段含硬字幕，建议截取前段使用。",
+    "evidence": [
+      {
+        "start": 0,
+        "end": 1,
+        "note": "穿黑斗篷女孩在车内抱玩偶，椅背较宽似后座但近景无法完全确认排位。"
+      },
+      {
+        "start": 1,
+        "end": 1.5,
+        "note": "女孩开口说话，底部出现硬字幕。"
+      }
+    ],
+    "total": 65,
+    "source": "gemini-4-neon",
+    "vertex_cost": {
+      "project": "cs-project-ahno8jia",
+      "model": "gemini-4-neon",
+      "location": "global",
+      "time_utc": "2026-12-11T11:12:29.684321+00:00",
+      "estimated_usd": 0.032079,
+      "usage": {
+        "promptTokenCount": 703,
+        "candidatesTokenCount": 199,
+        "totalTokenCount": 2701,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 513
+          },
+          {
+            "modality": "VIDEO",
+            "tokenCount": 190
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 199
+          }
+        ],
+        "thoughtsTokenCount": 1799
+      },
+      "pricing_date": "2026-12-11",
+      "response_id": "tdoba5T_K5ebvr0Pn6OekQ4"
+    }
+  }
+}

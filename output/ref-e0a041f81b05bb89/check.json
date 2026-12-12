@@ -1,0 +1,49 @@
+{
+  "card": {
+    "kind": "ref",
+    "novel": "default",
+    "name": "余男",
+    "role": "cast",
+    "title": "余男 设定图",
+    "prompt": "画风：真人实拍的写实电影画面，中式民俗悬疑惊悚质感，低照度夜景，青黑偏冷的低饱和色调，暗部保留细节，带细微胶片颗粒。\n角色设定图，纯白背景，不出现文字、标注和水印。同一个人、同一套服装的四个视图横向排开：面部正面特写、全身正面、全身侧面、全身背面，自然站姿，表情平静。\n余男：女性，三十岁左右，身形高挑精干，肩背结实；黑色齐耳短发，露出耳朵和后颈；脸型瘦削，眉毛平直，单眼皮，眼型细长，肤色偏小麦色，素颜；身穿深灰色翻领棉质短夹克，内搭黑色圆领T恤，黑色直筒工装长裤，黑色系带短靴。",
+    "target": "C:\\Users\\37967\\Desktop\\片荒克星\\bible\\default\\refs\\余男.png"
+  },
+  "image": "image.png",
+  "review": {
+    "ok": true,
+    "note": "人物与服装特征符合设定，四视图造型一致，无多余文字或水印。",
+    "source": "gemini-4-neon",
+    "vertex_cost": {
+      "project": "cs-project-ahno8jia",
+      "model": "gemini-4-neon",
+      "location": "global",
+      "time_utc": "2026-12-12T03:19:22.238699+00:00",
+      "estimated_usd": 0.010125,
+      "usage": {
+        "promptTokenCount": 1700,
+        "candidatesTokenCount": 27,
+        "totalTokenCount": 2035,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 600
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1100
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 27
+          }
+        ],
+        "thoughtsTokenCount": 308
+      },
+      "pricing_date": "2026-12-11",
+      "response_id": "Or0ca5LCE_yBkuEP1em18Ao"
+    }
+  }
+}

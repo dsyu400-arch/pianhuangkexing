@@ -1,0 +1,19 @@
+{
+  "card": {
+    "project": "721d097a7a5278c4",
+    "shot": 1,
+    "script": "雨停了，女孩推开窗，看见对街的灯亮了。",
+    "direction": "固定中景，保留推窗和灯亮两个动作",
+    "seconds": 3.0,
+    "version": 1
+  },
+  "video": "video.mp4",
+  "review": {
+    "source": "演示占位，未调用 AI",
+    "verdict": "无法判断",
+    "scores": null,
+    "total": null,
+    "evidence": [],
+    "comment": "测试图仅用于验证交付流程"
+  }
+}

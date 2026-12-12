@@ -1,0 +1,19 @@
+{
+  "card": {
+    "project": "721d097a7a5278c4",
+    "shot": 2,
+    "script": "桌上的收音机还亮着。",
+    "direction": "收音机特写，保持主体清晰",
+    "seconds": 2.0,
+    "version": 1
+  },
+  "video": "video.mp4",
+  "review": {
+    "source": "演示占位，未调用 AI",
+    "verdict": "无法判断",
+    "scores": null,
+    "total": null,
+    "evidence": [],
+    "comment": "测试图仅用于验证交付流程"
+  }
+}

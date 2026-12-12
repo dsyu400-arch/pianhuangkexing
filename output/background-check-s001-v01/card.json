@@ -1,0 +1,9 @@
+{
+  "shot": 1,
+  "version": 1,
+  "script": "女孩站在车外打开车门。",
+  "direction": "这是核对测试。逐项核对站在车外和打开车门是否可见，并给出时间证据。",
+  "seconds": 1.5,
+  "note": "有意设置偏差的测试要求，非原稿",
+  "project": "background-check"
+}

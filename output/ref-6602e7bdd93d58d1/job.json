@@ -1,0 +1,13 @@
+{
+  "id": "ref-6602e7bdd93d58d1",
+  "kind": "ref",
+  "role": "scene",
+  "novel": "default",
+  "title": "坡下 设定图",
+  "prompt": "画风：真人实拍的写实电影画面，中式民俗悬疑惊悚质感，低照度夜景，青黑偏冷的低饱和色调，暗部保留细节，带细微胶片颗粒。\n场景设定图，空镜，画面中没有任何人物，不出现文字和水印。\n坡下：郊外一道长满枯草的土坡脚下，一条没有标线的旧柏油路贴着坡脚横过，路面粗糙、散着砂粒，路肩是低矮的碎石和杂草；深夜，阴天，无雨无风；四周没有路灯，只有云层透下的微弱青灰色天光作环境底光，能看清人物和坡面的轮廓；路的远处没入均匀的黑暗；整体色调青黑偏冷。",
+  "seconds": null,
+  "refs": [],
+  "first_frame": null,
+  "output": "C:\\Users\\37967\\Desktop\\片荒克星\\output\\ref-6602e7bdd93d58d1\\render.partial.png",
+  "state": "C:\\Users\\37967\\Desktop\\片荒克星\\output\\ref-6602e7bdd93d58d1\\pending.json"
+}

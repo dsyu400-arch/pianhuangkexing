@@ -1,0 +1,9 @@
+{
+  "shot": 1,
+  "version": 1,
+  "script": "镜头中有一名女孩坐在车内后座。",
+  "direction": "核对车内人物与座位；给出可见时间证据。",
+  "seconds": 1.5,
+  "note": "依据文件名拟写的测试镜头单，并非原始脚本",
+  "project": "billing-check-86c7bd3bb1"
+}

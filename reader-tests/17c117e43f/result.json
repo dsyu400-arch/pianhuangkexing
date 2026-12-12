@@ -1,0 +1,10 @@
+{
+  "gemini-4-carbon": {
+    "ok": false,
+    "error": "当前进程无法通过已配置的代理连接 Google 鉴权服务"
+  },
+  "claude-opus-5.5": {
+    "ok": false,
+    "error": "473a-87e5-d2c96bcbc6f2}\\\\copilot\\\\pkg\\\\win32-x64\\\\.extracting-1.0.114-3240-1796989060576-2',\n  dest: 'C:\\\\Users\\\\37967\\\\AppData\\\\Local\\\\Packages\\\\openai.codex_2p2nqsd0c76g0\\\\AC\\\\#!sandbox.{64dfc0d5-d0f9-473a-87e5-d2c96bcbc6f2}\\\\copilot\\\\pkg\\\\win32-x64\\\\1.0.114'\n}\nPackage extraction took 5254ms\nFailed to extract bundled package: Error: EPERM: operation not permitted, rename 'C:\\Users\\37967\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{64dfc0d5-d0f9-473a-87e5-d2c96bcbc6f2}\\copilot\\pkg\\win32-x64\\.extracting-1.0.114-3240-1796989066962-3' -> 'C:\\Users\\37967\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{64dfc0d5-d0f9-473a-87e5-d2c96bcbc6f2}\\copilot\\pkg\\win32-x64\\1.0.114'\n    at async Object.rename (node:internal/fs/promises:1491:10)\n    at async Ea (sea-loader.js:8:2004)\n    at async Bh (sea-loader.js:10:56357)\n    at async Wh (sea-loader.js:12:1328)\n    at async Lp (sea-loader.js:12:716)\n    at async Cp (sea-loader.js:14:78) {\n  errno: -4048,\n  code: 'EPERM',\n  syscall: 'rename',\n  path: 'C:\\\\Users\\\\37967\\\\AppData\\\\Local\\\\Packages\\\\openai.codex_2p2nqsd0c76g0\\\\AC\\\\#!sandbox.{64dfc0d5-d0f9-473a-87e5-d2c96bcbc6f2}\\\\copilot\\\\pkg\\\\win32-x64\\\\.extracting-1.0.114-3240-1796989066962-3',\n  dest: 'C:\\\\Users\\\\37967\\\\AppData\\\\Local\\\\Packages\\\\openai.codex_2p2nqsd0c76g0\\\\AC\\\\#!sandbox.{64dfc0d5-d0f9-473a-87e5-d2c96bcbc6f2}\\\\copilot\\\\pkg\\\\win32-x64\\\\1.0.114'\n}\n"
+  }
+}

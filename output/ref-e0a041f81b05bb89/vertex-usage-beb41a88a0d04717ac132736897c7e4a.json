@@ -1,0 +1,32 @@
+{
+  "project": "cs-project-ahno8jia",
+  "model": "gemini-4-neon",
+  "location": "global",
+  "time_utc": "2026-12-12T03:19:22.238699+00:00",
+  "estimated_usd": 0.010125,
+  "usage": {
+    "promptTokenCount": 1700,
+    "candidatesTokenCount": 27,
+    "totalTokenCount": 2035,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 600
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1100
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 27
+      }
+    ],
+    "thoughtsTokenCount": 308
+  },
+  "pricing_date": "2026-12-11",
+  "response_id": "Or0ca5LCE_yBkuEP1em18Ao"
+}

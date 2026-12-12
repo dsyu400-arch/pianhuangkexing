@@ -1,0 +1,6 @@
+/runtime/codex-home/
+__pycache__/
+*.pyc
+*.lock
+*.sqlite-shm
+*.sqlite-wal

@@ -1,0 +1,4 @@
+{
+  "model": "claude-opus-5.5",
+  "reply": "{\"shots\":[{\"shot\":1,\"seconds\":1.5},{\"shot\":2,\"seconds\":1.2},{\"shot\":3,\"seconds\":1.5},{\"shot\":4,\"seconds\":0.8},{\"shot\":5,\"seconds\":1.2},{\"shot\":6,\"seconds\":0.8},{\"shot\":7,\"seconds\":0.5},{\"shot\":8,\"seconds\":0.5},{\"shot\":9,\"seconds\":0.9},{\"shot\":10,\"seconds\":1.8}]}"
+}

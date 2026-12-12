@@ -1,0 +1,38 @@
+{
+  "claude-opus-5.5": {
+    "ok": true,
+    "answer": "短句一句一行，节奏像心跳一样急，《职业本能瞬间接管身体。》这一句把余男来不及思考的那一瞬写得很真切。纸人先救人，车灯才亮起来，这种先后顺序让人背后发凉，危险和守护好像同时到了。",
+    "verified_quotes": [
+      "职业本能瞬间接管身体。"
+    ]
+  },
+  "gemini-4-carbon": {
+    "ok": true,
+    "answer": {
+      "text": "短促有力的独句成段极具电影镜头感，仅在呼吸之间便拉满了千钧一发的惊险与悬疑氛围。尤其是《职业本能瞬间接管身体》这一描写堪称点睛之笔，无需多余铺垫便让主角敏锐干练的形象跃然纸上。",
+      "modelVersion": "gemini-4-carbon",
+      "usage": {
+        "promptTokenCount": 190,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 2165,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 190
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 67
+          }
+        ],
+        "thoughtsTokenCount": 1908
+      }
+    },
+    "verified_quotes": [
+      "职业本能瞬间接管身体"
+    ]
+  }
+}

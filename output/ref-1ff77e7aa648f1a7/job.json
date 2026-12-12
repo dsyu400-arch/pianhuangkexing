@@ -1,0 +1,13 @@
+{
+  "id": "ref-1ff77e7aa648f1a7",
+  "kind": "ref",
+  "role": "cast",
+  "novel": "default",
+  "title": "纸人 设定图",
+  "prompt": "画风：真人实拍的写实电影画面，中式民俗悬疑惊悚质感，低照度夜景，青黑偏冷的低饱和色调，暗部保留细节，带细微胶片颗粒。\n道具设定图，纯白背景，不出现文字、标注和水印，画面中没有人物。同一件物品的正面与侧面两个视图。\n纸人：略泛黄的白色薄纸手工剪成的扁平人形，高约十二厘米，巴掌大小；圆头，躯干短，四肢细短，两只小手各剪出三道短指；脸上只有墨点的两只圆眼，胸口用朱砂红画着一道竖向符纹；纸面薄而平，边缘带手剪的毛边。",
+  "seconds": null,
+  "refs": [],
+  "first_frame": null,
+  "output": "C:\\Users\\37967\\Desktop\\片荒克星\\output\\ref-1ff77e7aa648f1a7\\render.partial.png",
+  "state": "C:\\Users\\37967\\Desktop\\片荒克星\\output\\ref-1ff77e7aa648f1a7\\pending.json"
+}

@@ -1,0 +1,10 @@
+{
+  "gpt-6.3-astra": {
+    "ok": false,
+    "error": "6.3-astra is used. This will use fallback model metadata.\n2026-12-12T04:44:20.924835Z  WARN codex_models_manager::model_info: Unknown model gpt-6.3-astra is used. This will use fallback model metadata.\nwarning: Configured service tier `priority` is not advertised as supported for model `gpt-6.3-astra` and will be omitted from requests.\nwarning: Model metadata for `gpt-6.3-astra` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.\n2026-12-12T04:44:23.463255Z  WARN codex_core::session::startup_prewarm: startup websocket prewarm setup failed: The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account.\n2026-12-12T04:44:24.539063Z  WARN codex_models_manager::model_info: Unknown model gpt-6.3-astra is used. This will use fallback model metadata.\n2026-12-12T04:44:24.547259Z  WARN codex_models_manager::model_info: Unknown model gpt-6.3-astra is used. This will use fallback model metadata.\n2026-12-12T04:44:25.443117Z  WARN codex_rmcp_client::stdio_server_launcher: Failed to read MCP server stderr (C:\\Users\\37967\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe\\uvx.EXE): stream did not contain valid UTF-8\nERROR: The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account.\nERROR: The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account.\n"
+  },
+  "gemini-4-carbon": {
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

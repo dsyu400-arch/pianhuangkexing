@@ -1,0 +1,30 @@
+{
+  "card": {
+    "shot": 1,
+    "version": 1,
+    "script": "女孩站在车外打开车门。",
+    "direction": "这是核对测试。逐项核对站在车外和打开车门是否可见，并给出时间证据。",
+    "seconds": 1.5,
+    "note": "有意设置偏差的测试要求，非原稿",
+    "project": "background-check"
+  },
+  "video": "video.mp4",
+  "review": {
+    "verdict": "建议重生",
+    "scores": {
+      "脚本符合度": 18,
+      "画面与动作": 16,
+      "剪辑可用性": 5
+    },
+    "comment": "画面内容与脚本要求不符，未见站在车外及开门动作，仅见女孩坐在车内抱玩偶说话，建议重生。",
+    "evidence": [
+      {
+        "start": 0.0,
+        "end": 1.5,
+        "note": "女孩坐于车内怀抱玩偶，未见站在车外，也未见打开车门动作。"
+      }
+    ],
+    "total": 39,
+    "source": "gemini-4-neon"
+  }
+}

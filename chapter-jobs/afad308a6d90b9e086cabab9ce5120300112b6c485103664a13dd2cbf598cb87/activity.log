@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 237, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 235, in main
+    cards=pipeline(text,{m:body(pair[m]["answer"]) for m in (A,B)},folder,novel,bible,limits)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 133, in pipeline
+    if i: raise ValueError("返修后仍有分歧；保留记录，不交付")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 返修后仍有分歧；保留记录，不交付
+Traceback (most recent call last):
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 237, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 235, in main
+    cards=pipeline(text,{m:body(pair[m]["answer"]) for m in (A,B)},folder,novel,bible,limits)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\37967\Desktop\片荒克星\chapter_exchange.py", line 133, in pipeline
+    if i: raise ValueError("返修后仍有分歧；保留记录，不交付")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 返修后仍有分歧；保留记录，不交付
+plan-ca6bd62dde040e72 分段数 1 任务数 5

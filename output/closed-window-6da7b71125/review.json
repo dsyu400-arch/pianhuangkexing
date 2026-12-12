@@ -1,0 +1,30 @@
+{
+  "card": {
+    "project": "closed-window-6da7b71125",
+    "shot": 1,
+    "version": 1,
+    "seconds": 1.5,
+    "script": "女孩坐在车里抱着玩偶。",
+    "direction": "核对人物、车内环境与怀中物品，注明可见时间段；不确定的细节不要推断。",
+    "note": "关闭交互窗口后的后台验收镜头单"
+  },
+  "video": "video.mp4",
+  "review": {
+    "verdict": "整镜采用",
+    "scores": {
+      "脚本符合度": 42,
+      "画面与动作": 17,
+      "剪辑可用性": 9
+    },
+    "comment": "人物、车内环境与玩偶均符合脚本，后段带字幕，整体可用。",
+    "evidence": [
+      {
+        "start": 0,
+        "end": 1,
+        "note": "女孩坐于车内座椅前，怀抱布艺玩偶，1秒处画面出现字幕。"
+      }
+    ],
+    "total": 68,
+    "source": "gemini-4-neon"
+  }
+}

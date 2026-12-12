@@ -1,0 +1,32 @@
+{
+  "generator_argv": [
+    "{python}",
+    "{root}\\dreamina_adapter.py",
+    "{job}",
+    "{output}"
+  ],
+  "image_argv": [
+    "{python}",
+    "{root}\\dreamina_adapter.py",
+    "{job}",
+    "{output}"
+  ],
+  "generator_timeout": 3600,
+  "generate_concurrency": 3,
+  "image_concurrency": 4,
+  "review_concurrency": 2,
+  "max_segment_seconds": 15,
+  "reference_images": true,
+  "dreamina": {
+    "video_model": "seedance_2.5",
+    "video_resolution": "720p",
+    "image_model": "jm_image_model_gg_bp_21",
+    "image_resolution": "1K",
+    "ratio": "16:9",
+    "video_credits_per_second": 120,
+    "image_credit_ceiling": 20
+  },
+  "vertex_project": "",
+  "vertex_location": "global",
+  "model": "gemini-4-neon"
+}
